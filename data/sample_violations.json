@@ -1,0 +1,58 @@
+[
+  {
+    "violation_id": "V-2026-0412-001",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Walk-in cooler holding raw chicken at 48F; FDA requires 41F or below.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Thermometer calibrated; unit overloaded with product."
+  },
+  {
+    "violation_id": "V-2026-0412-002",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Cutting board used for raw seafood then immediately for salad prep without sanitizing.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Staff unaware of color-coded board policy."
+  },
+  {
+    "violation_id": "V-2026-0412-003",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Dishwasher sanitizer concentration below required ppm on three consecutive checks.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Chemical dispenser appears clogged."
+  },
+  {
+    "violation_id": "V-2026-0412-004",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Employee handled ready-to-eat buns with bare hands; no glove change after handling cash.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Gloves available but not enforced at expo station."
+  },
+  {
+    "violation_id": "V-2026-0412-005",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Allergen matrix posted but missing tree-nut declaration for seasonal pesto.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Menu updated last week; allergen sheet not revised."
+  },
+  {
+    "violation_id": "V-2026-0412-006",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Floor drain in prep area slow-draining with visible organic buildup.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "No pest activity observed; maintenance ticket recommended."
+  },
+  {
+    "violation_id": "V-2026-0412-007",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Temperature logs for hot holding line incomplete for prior weekend.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Digital probe available; paper log partially filled."
+  },
+  {
+    "violation_id": "V-2026-0412-008",
+    "establishment": "Harbor Grill & Bistro",
+    "description": "Mouse droppings observed behind dry storage shelving near flour bags.",
+    "observed_at": "2026-04-12",
+    "inspector_notes": "Pest control contract on file; last service 45 days ago."
+  }
+]
